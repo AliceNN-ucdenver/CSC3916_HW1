@@ -1,14 +1,14 @@
 {
   "name": "csc3916_hw1",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
     "test": "mocha --timeout 10000 --exit",
     "start": "node -r dotenv/config server.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "description": "",
   "dependencies": {
     "dotenv": "^17.2.3",
